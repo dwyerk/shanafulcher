@@ -16,6 +16,16 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.shanafulcher.com/posts/do-we-have-too-many-police-officers</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.shanafulcher.com/posts/nov-18-council-meeting-summary</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.shanafulcher.com/posts/jumping-right-into-things</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
