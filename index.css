@@ -1545,6 +1545,56 @@ body.dark-theme .modal-body-content h5 {
   font-size: 1.3rem;
 }
 
+.modal-body-content .table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: var(--space-md) 0 var(--space-lg);
+  border: 1px solid var(--bg-card-border);
+  border-radius: var(--border-radius-sm);
+  background-color: var(--bg-card);
+}
+
+.modal-body-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.modal-body-content th,
+.modal-body-content td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--bg-card-border);
+  color: var(--text-main) !important;
+  vertical-align: top;
+}
+
+.modal-body-content thead th {
+  background-color: rgba(var(--color-primary-rgb), 0.08);
+  color: var(--color-primary) !important;
+  font-weight: 700;
+  border-bottom: 2px solid rgba(var(--color-primary-rgb), 0.2);
+}
+
+body.dark-theme .modal-body-content thead th {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: #FFFFFF !important;
+  border-bottom-color: rgba(255, 255, 255, 0.15);
+}
+
+.modal-body-content tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.modal-body-content tbody tr:nth-child(even) {
+  background-color: rgba(var(--color-primary-rgb), 0.025);
+}
+
+body.dark-theme .modal-body-content tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.025);
+}
+
 .modal-footer {
   padding: var(--space-md) var(--space-xl);
   border-top: 1px solid var(--bg-card-border);

@@ -274,6 +274,10 @@ function compilePosts() {
     let contentHtml = '';
     try {
       contentHtml = marked.parse(body).trim();
+      // Wrap Markdown tables in a scrollable container for responsive mobile/modal layout
+      contentHtml = contentHtml
+        .replace(/<table>/g, '<div class="table-responsive"><table>')
+        .replace(/<\/table>/g, '</table></div>');
     } catch (err) {
       console.error(`Error parsing Markdown in ${file}:`, err.message);
       contentHtml = body; // Fallback
